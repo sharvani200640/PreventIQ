@@ -241,3 +241,22 @@ document.getElementById("simulateBtn")
         `;
 
     });
+
+    Papa.parse("data/diabetes.csv", {
+    download: true,
+    header: true,
+    dynamicTyping: true,
+    skipEmptyLines: true,
+
+    complete: function(results) {
+        const dataset = results.data;
+
+        console.log("Dataset connected successfully!");
+        console.log("Total records:", dataset.length);
+        console.log(dataset.slice(0, 5));
+    },
+
+    error: function(error) {
+        console.error("Dataset loading failed:", error);
+    }
+});
