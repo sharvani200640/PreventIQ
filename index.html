@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PreventIQ - Healthcare Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">✚</span>
+            PreventIQ
+        </div>
+
+        <p class="tagline">Healthcare Intelligence</p>
+
+        <p class="nav-title">WORKSPACE</p>
+
+        <nav>
+            <button class="nav-link active"
+                    data-page="dashboard">
+                ▦ &nbsp; Dashboard
+            </button>
+
+            <button class="nav-link"
+                    data-page="screening">
+                ♡ &nbsp; Health Screening
+            </button>
+
+            <button class="nav-link"
+                    data-page="explainability">
+                ◎ &nbsp; Explainable AI
+            </button>
+
+            <button class="nav-link"
+                    data-page="simulator">
+                ⚙ &nbsp; What-If Simulator
+            </button>
+
+            <button class="nav-link"
+                    data-page="analytics">
+                ▥ &nbsp; Data Analytics
+            </button>
+
+            <button class="nav-link"
+                    data-page="prevention">
+                ✓ &nbsp; Preventive Care
+            </button>
+
+            <button class="nav-link"
+                    data-page="about">
+                ⓘ &nbsp; About
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span>● UI Prototype</span>
+            <p>VERTECHX 13.0 Datathon</p>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <button id="menuBtn">☰</button>
+                <h2 id="pageTitle">Overview</h2>
+            </div>
+
+            <span class="status-badge">
+                Educational Prototype
+            </span>
+
+        </header>
+
+        <!-- DASHBOARD -->
+
+        <section id="dashboard" class="page active-page">
+
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        INTELLIGENT PREVENTIVE HEALTHCARE
+                    </span>
+
+                    <h1>Prevention starts<br>with awareness.</h1>
+
+                    <p>
+                        Understand health indicators, discover
+                        meaningful patterns and explore preventive
+                        healthcare through data intelligence.
+                    </p>
+
+                    <button class="primary-btn"
+                            onclick="showPage('screening')">
+                        Start Health Screening →
+                    </button>
+
+                </div>
+
+                <div class="hero-icon">♡</div>
+
+            </div>
+
+            <div class="section-heading">
+                <h2>Healthcare Overview</h2>
+                <p>Our data-driven approach to health awareness</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span class="icon">▤</span>
+                    <p>Dataset Records</p>
+                    <h2>253,680</h2>
+                    <small>BRFSS 2015 dataset</small>
+                </div>
+
+                <div class="stat-card">
+                    <span class="icon">♡</span>
+                    <p>Health Indicators</p>
+                    <h2>21</h2>
+                    <small>Dataset features</small>
+                </div>
+
+                <div class="stat-card">
+                    <span class="icon">◎</span>
+                    <p>Machine Learning</p>
+                    <h2>AI</h2>
+                    <small>Planned integration</small>
+                </div>
+
+                <div class="stat-card">
+                    <span class="icon">✓</span>
+                    <p>Privacy First</p>
+                    <h2>Local</h2>
+                    <small>No account required</small>
+                </div>
+
+            </div>
+
+            <div class="section-heading">
+                <h2>Explore PreventIQ</h2>
+                <p>Everything you need in one platform</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="card">
+                    <span class="icon">♡</span>
+                    <h3>Health Screening</h3>
+                    <p>
+                        Explore health indicators through
+                        an interactive questionnaire.
+                    </p>
+                    <button class="text-btn"
+                            onclick="showPage('screening')">
+                        Start screening →
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">◎</span>
+                    <h3>Explainable AI</h3>
+                    <p>
+                        Understand the factors that influence
+                        machine learning predictions.
+                    </p>
+                    <button class="text-btn"
+                            onclick="showPage('explainability')">
+                        Explore insights →
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">⚙</span>
+                    <h3>What-If Simulator</h3>
+                    <p>
+                        Explore different lifestyle scenarios
+                        and their model inputs.
+                    </p>
+                    <button class="text-btn"
+                            onclick="showPage('simulator')">
+                        Try simulator →
+                    </button>
+                </article>
+
+                <article class="card">
+                    <span class="icon">▥</span>
+                    <h3>Population Analytics</h3>
+                    <p>
+                        Discover patterns and relationships
+                        in healthcare datasets.
+                    </p>
+                    <button class="text-btn"
+                            onclick="showPage('analytics')">
+                        View analytics →
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- HEALTH SCREENING -->
+
+        <section id="screening" class="page">
+
+            <div class="section-heading">
+                <h1>Personal Health Screening</h1>
+                <p>Explore your health and lifestyle indicators.</p>
+            </div>
+
+            <div class="card">
+
+                <h2>Health Questionnaire</h2>
+
+                <form id="healthForm">
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="age">Age</label>
+                            <input type="number" id="age"
+                                   min="18" max="120"
+                                   placeholder="Enter age" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="bmi">BMI</label>
+                            <input type="number" id="bmi"
+                                   min="12" max="98" step="0.1"
+                                   placeholder="Enter BMI" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="bp">High Blood Pressure</label>
+                            <select id="bp">
+                                <option>No</option>
+                                <option>Yes</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="cholesterol">High Cholesterol</label>
+                            <select id="cholesterol">
+                                <option>No</option>
+                                <option>Yes</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="activity">Physical Activity</label>
+                            <select id="activity">
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="smoking">Smoking History</label>
+                            <select id="smoking">
+                                <option>No</option>
+                                <option>Yes</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="heart">Heart Disease History</label>
+                            <select id="heart">
+                                <option>No</option>
+                                <option>Yes</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="health">General Health</label>
+                            <select id="health">
+                                <option>Excellent</option>
+                                <option>Very Good</option>
+                                <option>Good</option>
+                                <option>Fair</option>
+                                <option>Poor</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="fruits">Daily Fruit Consumption</label>
+                            <select id="fruits">
+                                <option>Yes</option>
+                                <option>No</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="vegetables">Daily Vegetable Consumption</label>
+                            <select id="vegetables">
+                                <option>Yes</option>
+                                <option>No</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Analyse Health Indicators
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div id="screeningResult"></div>
+
+        </section>
+
+        <!-- EXPLAINABLE AI -->
+
+        <section id="explainability" class="page">
+
+            <div class="section-heading">
+                <h1>Explainable AI</h1>
+                <p>Making healthcare intelligence transparent.</p>
+            </div>
+
+            <div class="card">
+
+                <h2>Feature Contribution Preview</h2>
+
+                <p class="notice">
+                    Illustrative UI values only.
+                    These are not trained model results.
+                </p>
+
+                <div class="bar-item">
+                    <label>Blood Pressure</label>
+                    <div class="bar-track">
+                        <div class="bar" style="width:85%"></div>
+                    </div>
+                </div>
+
+                <div class="bar-item">
+                    <label>Body Mass Index</label>
+                    <div class="bar-track">
+                        <div class="bar" style="width:72%"></div>
+                    </div>
+                </div>
+
+                <div class="bar-item">
+                    <label>Physical Activity</label>
+                    <div class="bar-track">
+                        <div class="bar" style="width:58%"></div>
+                    </div>
+                </div>
+
+                <div class="bar-item">
+                    <label>Age Group</label>
+                    <div class="bar-track">
+                        <div class="bar" style="width:43%"></div>
+                    </div>
+                </div>
+
+                <div class="bar-item">
+                    <label>General Health</label>
+                    <div class="bar-track">
+                        <div class="bar" style="width:32%"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHAT-IF SIMULATOR -->
+
+        <section id="simulator" class="page">
+
+            <div class="section-heading">
+                <h1>What-If Health Simulator</h1>
+                <p>Explore hypothetical lifestyle changes.</p>
+            </div>
+
+            <div class="card">
+
+                <h2>Customize Your Scenario</h2>
+
+                <div class="field">
+                    <label>
+                        Simulated BMI:
+                        <strong id="bmiValue">30</strong>
+                    </label>
+
+                    <input type="range" id="simBMI"
+                           min="12" max="98"
+                           step="0.5" value="30">
+                </div>
+
+                <div class="field">
+                    <label for="simActivity">Physical Activity</label>
+                    <select id="simActivity">
+                        <option>Inactive</option>
+                        <option>Active</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="simBP">High Blood Pressure</label>
+                    <select id="simBP">
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+                <button class="primary-btn" id="simulateBtn">
+                    Run Simulation
+                </button>
+
+                <div id="simulationResult"></div>
+
+            </div>
+
+        </section>
+
+        <!-- ANALYTICS -->
+
+        <section id="analytics" class="page">
+
+            <div class="section-heading">
+                <h1>Population Health Analytics</h1>
+                <p>Understanding patterns in healthcare data.</p>
+            </div>
+
+            <div class="card">
+
+                <h2>Diabetes Dataset Overview</h2>
+
+                <div class="chart-container">
+
+                    <div class="donut">
+                        <div class="donut-center">
+                            <h2>253K+</h2>
+                            <small>Records</small>
+                        </div>
+                    </div>
+
+                    <div class="legend">
+                        <p><span class="dot green"></span>
+                            Negative class — 86.1%
+                        </p>
+
+                        <p><span class="dot orange"></span>
+                            Positive class — 13.9%
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="notice">
+                    Static reference statistics for the full
+                    binary BRFSS dataset. Live CSV analysis
+                    is not connected in this UI version.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PREVENTIVE CARE -->
+
+        <section id="prevention" class="page">
+
+            <div class="section-heading">
+                <h1>Preventive Healthcare</h1>
+                <p>Small habits for better health awareness.</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="card">
+                    <span class="icon">♧</span>
+                    <h3>Balanced Nutrition</h3>
+                    <p>Explore a varied and balanced diet.</p>
+                </div>
+
+                <div class="card">
+                    <span class="icon">↗</span>
+                    <h3>Physical Activity</h3>
+                    <p>Choose regular movement suitable for you.</p>
+                </div>
+
+                <div class="card">
+                    <span class="icon">♡</span>
+                    <h3>Routine Screening</h3>
+                    <p>Discuss appropriate health checks with a clinician.</p>
+                </div>
+
+                <div class="card">
+                    <span class="icon">☾</span>
+                    <h3>Healthy Sleep</h3>
+                    <p>Maintain consistent and adequate sleep habits.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section id="about" class="page">
+
+            <div class="section-heading">
+                <h1>About PreventIQ</h1>
+            </div>
+
+            <div class="card">
+                <h2>Our Mission</h2>
+
+                <p>
+                    PreventIQ aims to make healthcare data
+                    understandable and support preventive
+                    health awareness.
+                </p>
+
+                <h3>Technology Stack</h3>
+
+                <p>HTML, CSS, JavaScript and planned TensorFlow.js integration.</p>
+
+                <h3>Dataset</h3>
+
+                <p>Diabetes Health Indicators — BRFSS 2015.</p>
+
+                <a href="https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset"
+                   target="_blank" rel="noopener">
+                    View Dataset Source
+                </a>
+
+                <p class="notice">
+                    Educational prototype only.
+                    Not a medical diagnosis or a replacement
+                    for professional healthcare advice.
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            PreventIQ © 2026 |
+            VERTECHX 13.0 |
+            Healthcare & Well-being
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
